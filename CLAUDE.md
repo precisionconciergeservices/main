@@ -13,7 +13,7 @@ Pushing to `main` publishes the site in about a minute. There is no build step.
 - Phone: (561) 713-5710, dial link `tel:+15617135710`
 - Email: info@precisionconciergeservice.com
 - Service areas: Broward County, Palm Beach County, and the Treasure Coast, in that order. Name only these three regions, never individual cities (contact form hint text is the only exception).
-- Services: residential and estate packing, Professional Organization (closets, kitchens, pantries, garages, plus move-in unpacking and set-up), and Designer Logistics (pickup, delivery, unpack, place and install of individual furniture, art and antique pieces for interior designers and collectors). Not a household moving company. Corporate relocation and the separate "Destination Unpacking" service were removed Nov 2026; do not bring them back.
+- Services: residential and estate packing, Professional Organization (closets, kitchens, pantries, garages; a separate add-on, not included with unpacking). Unpacking at the new home is only done when the client selects it, and it does not include organizing, and Designer Logistics (pickup, delivery, unpack, place and install of individual furniture, art and antique pieces for interior designers and collectors). Not a household moving company. Corporate relocation and the separate "Destination Unpacking" service were removed Nov 2026; do not bring them back.
 
 ## Brand
 - Use only the official logo in `images/` (`logo.png`, `logo-mark.png`, `logo-original.png`). Never create a substitute monogram.
