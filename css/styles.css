@@ -102,8 +102,8 @@ p{color:#3d3d3d}
 
 /* Image frames (fall back to an elegant gradient if the image is missing) */
 .frame{position:relative;background:linear-gradient(135deg,#2a2622,#141414);min-height:420px;overflow:hidden}
-.frame img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
-.frame::after{content:"";position:absolute;inset:18px;border:1px solid rgba(197,162,83,.55);pointer-events:none}
+.frame img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;z-index:1}
+.frame::after{content:"";position:absolute;z-index:2;inset:18px;border:1px solid rgba(197,162,83,.55);pointer-events:none}
 .frame .ph{position:absolute;inset:0;display:grid;place-items:center;color:var(--gold);font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;text-align:center;padding:30px}
 
 /* Feature list */
@@ -144,6 +144,8 @@ p{color:#3d3d3d}
 .quote p{font-family:var(--serif);font-style:italic;font-size:1.12rem;color:var(--ink);margin:40px 0 24px;line-height:1.6}
 .quote cite{font-style:normal;font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:700}
 .stars{color:var(--gold);letter-spacing:4px;font-size:.9rem}
+
+.grid-quotes{grid-template-columns:repeat(2,minmax(0,440px));justify-content:center}
 
 /* Service areas */
 .areas{display:grid;grid-template-columns:repeat(3,1fr);gap:34px}
@@ -228,7 +230,7 @@ p{color:#3d3d3d}
   .menu-toggle{display:block}
   .nav{position:fixed;top:84px;left:0;right:0;background:var(--black);flex-direction:column;align-items:flex-start;padding:30px 5%;gap:20px;visibility:hidden;opacity:0;transform:translateY(-12px);transition:opacity .25s,transform .25s,visibility .25s;border-bottom:1px solid #222}
   .nav.open{visibility:visible;opacity:1;transform:none}
-  .grid-2,.grid-3,.contact-grid,.duo{grid-template-columns:1fr;gap:40px}
+  .grid-2,.grid-3,.contact-grid,.duo,.grid-quotes{grid-template-columns:1fr;gap:40px}
   .duo > div + div{border-left:none;border-top:1px solid var(--line)}
   .section{padding:80px 0}
   .form{padding:36px 24px}
