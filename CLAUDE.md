@@ -12,7 +12,7 @@ Pushing to `main` publishes the site in about a minute. There is no build step.
 ## Business facts (keep consistent everywhere)
 - Phone: (561) 713-5710, dial link `tel:+15617135710`
 - Email: info@precisionconciergeservice.com
-- Service areas: Broward County, Palm Beach County, and the Treasure Coast (list them in that order)
+- Service areas: Broward County, Palm Beach County, and the Treasure Coast, in that order. Name only these three regions, never individual cities (contact form hint text is the only exception).
 - Services: residential and estate packing, corporate relocation packing, destination unpacking. Not a moving company.
 
 ## Brand
