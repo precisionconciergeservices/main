@@ -145,6 +145,8 @@ p{color:#3d3d3d}
 .quote cite{font-style:normal;font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:700}
 .stars{color:var(--gold);letter-spacing:4px;font-size:.9rem}
 
+.grid-services{grid-template-columns:repeat(4,1fr);gap:26px}
+.grid-services .card-body{padding:30px 24px 32px}
 .grid-quotes{grid-template-columns:repeat(2,minmax(0,440px));justify-content:center}
 
 /* Service areas */
@@ -221,6 +223,16 @@ p{color:#3d3d3d}
 @media (prefers-reduced-motion: reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 
 /* Responsive */
+@media (max-width:1180px){
+  .grid-services{grid-template-columns:1fr 1fr}
+  .nav{gap:20px}
+  .nav a{letter-spacing:.12em;white-space:nowrap}
+  .nav .btn{padding:12px 16px}
+  .logo-text{font-size:.95rem;white-space:nowrap}
+}
+@media (min-width:861px) and (max-width:1000px){
+  .logo-text{display:none}
+}
 @media (max-width:1000px){
   .grid-4{grid-template-columns:1fr 1fr}
   .footer-grid{grid-template-columns:1fr 1fr}
